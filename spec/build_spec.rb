@@ -8,6 +8,14 @@ RSpec.describe "built pages" do
     raise "middleman build failed" unless built
   end
 
+  it "name freelance clients on the compact resume, which hides responsibilities" do
+    compact = File.read("build/resume/compact/index.html", encoding: "UTF-8")
+    full = File.read("build/resume/index.html", encoding: "UTF-8")
+
+    expect(compact).to include("Clients include")
+    expect(full).not_to include("Clients include")
+  end
+
   it "have one doctype and head each" do
     paths = Dir.glob("build/**/*.html")
     repeated = paths.reject do |path|

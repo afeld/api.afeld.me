@@ -10,7 +10,11 @@
     <% end %>
   </h3>
   <div class="dates"><%= date_row(job, compact: current_page.data.compact_resume) %></div>
-  <p><%= job.description %></p>
+  <p>
+    <%= job.description %>
+    <%# the full resume covers these under responsibilities %>
+    <%= job['clients'] if current_page.data.compact_resume %>
+  </p>
   <% if job['responsibilities'] && !current_page.data.compact_resume %>
     <ul class="responsibilities">
       <% job.responsibilities.each do |resp| %>
