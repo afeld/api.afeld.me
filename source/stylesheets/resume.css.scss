@@ -155,7 +155,22 @@ nav[data-toggle="toc"] .nav > li > a {
 
   .listing h3 {
     display: inline;
-    font-size: revert;
+    font-size: 1.1rem;
+  }
+
+  .listing {
+    margin-bottom: 1.3rem;
+  }
+
+  .listing p {
+    font-size: 0.9rem;
+    line-height: 1.3;
+  }
+
+  @media print, screen and (min-width: $column-break) {
+    .listings {
+      grid-template-columns: 5.5rem 1fr;
+    }
   }
 
   // floated dates squeeze the text on narrow screens
