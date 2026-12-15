@@ -9,9 +9,9 @@
       <%= job.organization %>
     <% end %>
   </h3>
-  <div class="dates"><%= date_row(job) %></div>
+  <div class="dates"><%= date_row(job, compact: current_page.data.compact_resume) %></div>
   <p><%= job.description %></p>
-  <% if job['responsibilities']  %>
+  <% if job['responsibilities'] && !current_page.data.compact_resume %>
     <ul class="responsibilities">
       <% job.responsibilities.each do |resp| %>
         <li>
@@ -33,7 +33,7 @@
       <% end %>
     </ul>
   <% end %>
-  <% if job['skills'] && job.skills.any? %>
+  <% if job['skills'] && job.skills.any? && !current_page.data.compact_resume %>
     <div><em>Skills/tools:</em> <%= job.skills.join(', ') %></div>
   <% end %>
 </div>

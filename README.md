@@ -47,19 +47,16 @@ htmlproofer ./build
    uv run pytest
    ```
 
+## Compact resume
+
+[`/resume/compact/`](http://localhost:4567/resume/compact/) is a shorter version of the resume, built from the same data and partials. Pages with `compact_resume: true` in their front matter leave out the details.
+
 ## Customizing for specific roles
 
-1. Create a new branch locally from [the `compact` branch](https://github.com/afeld/api.afeld.me/compare/main...compact)
-1. Get the latest updates:
-
-   ```sh
-   git fetch
-   git rebase origin/main
-   ```
-
-1. Add `"skip": true` to roles that should be hidden
-1. Open Chrome to preview
-1. Print to PDF
+1. Add `"skip": true` to roles in [`data/resume.json`](data/resume.json) that should be hidden. This hides them from both resumes.
+1. Start the server, and open the full or compact resume in Chrome.
+1. Print to PDF.
+1. Discard the change.
 
 ## See also
 

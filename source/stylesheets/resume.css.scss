@@ -146,6 +146,25 @@ nav[data-toggle="toc"] .nav > li > a {
   }
 }
 
+// fit more on each page, for /resume/compact/
+.compact {
+  .grid-wrap {
+    margin-bottom: 1rem;
+  }
+
+  .listing h3 {
+    display: inline;
+    font-size: revert;
+  }
+
+  // floated dates squeeze the text on narrow screens
+  @media print, screen and (min-width: $column-break) {
+    .dates {
+      float: right;
+    }
+  }
+}
+
 // https://css-tricks.com/hash-tag-links-padding/
 *[id]::before {
   $anchor-offset: 2rem;

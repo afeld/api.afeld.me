@@ -1,0 +1,23 @@
+---
+title: Resume
+# not named "compact", since that is a Hash method and so always truthy
+compact_resume: true
+# keep search engines pointed at the full resume
+noindex: true
+---
+
+<% content_for :head do %>
+  <%= partial 'resume/head' %>
+<% end %>
+
+<div class="compact">
+  <h2 id="top">Top</h2>
+  <%= partial 'resume/nav' %>
+  <%= partial 'resume/meta' %>
+  <%= partial 'resume/experience' %>
+  <%= partial 'resume/skills' %>
+  <%= partial 'resume/edu' %>
+</div>
+<script>
+  anchors.add('h2,h3');
+</script>
