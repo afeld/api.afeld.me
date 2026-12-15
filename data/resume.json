@@ -126,6 +126,7 @@
           "GitHub",
           "IT policy",
           "JavaScript",
+          "management",
           "security compliance"
         ],
         "responsibilities": [
@@ -452,7 +453,14 @@
         "end_date": null,
         "hours": 15,
         "employees": 4370,
-        "skills": ["Git", "GitHub", "Python", "public speaking", "teaching"],
+        "skills": [
+          "Git",
+          "GitHub",
+          "management",
+          "Python",
+          "public speaking",
+          "teaching"
+        ],
         "responsibilities": [
           {
             "group": "School of International and Public Affairs (SIPA)",
@@ -526,6 +534,7 @@
           "GitHub",
           "HTML",
           "JavaScript",
+          "management",
           "NodeJS",
           "Python",
           "public speaking",
