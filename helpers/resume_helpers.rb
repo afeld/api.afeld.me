@@ -45,10 +45,10 @@ module ResumeHelpers
     end
   end
 
-  def date_row(job)
+  def date_row(job, compact: false)
     [
-      date_range(job),
-      hours_per_week(job.hours),
+      date_range(job, compact: compact),
+      (hours_per_week(job.hours) unless compact),
       # num_employees(job)
     ].compact.join(", ")
   end

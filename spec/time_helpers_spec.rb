@@ -1,3 +1,4 @@
+require "hashie"
 require_relative "../helpers/time_helpers"
 
 class TestableTimeHelpers
@@ -27,6 +28,17 @@ RSpec.describe TimeHelpers do
 
     it "parses a full date" do
       expect(@helper.date("2021-10-01")).to eq("<time datetime=\"2021-10-01\">Oct 1, 2021</time>")
+    end
+
+    it "drops the day when compact" do
+      expect(@helper.date("2021-10-01", compact: true)).to eq("<time datetime=\"2021-10\">Oct 2021</time>")
+    end
+  end
+
+  describe "#date_range" do
+    it "drops the day when compact" do
+      job = Hashie::Mash.new({start_date: "2021-10-01", end_date: nil})
+      expect(@helper.date_range(job, compact: true)).to eq("<time datetime=\"2021-10\">Oct 2021</time> — present")
     end
   end
 end

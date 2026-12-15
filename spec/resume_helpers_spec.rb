@@ -1,5 +1,6 @@
 require "active_support"
 require "active_support/core_ext/object/blank"
+require "active_support/core_ext/string/inflections"
 require "hashie"
 require "json"
 require_relative "../helpers/resume_helpers"
@@ -17,6 +18,18 @@ end
 
 RSpec.describe ResumeHelpers do
   before { @helper = TestableResumeHelpers.new }
+
+  describe "#date_row" do
+    let(:job) { Hashie::Mash.new({start_date: "2019-01", end_date: "2020-01", hours: 20}) }
+
+    it "includes the hours per week" do
+      expect(@helper.date_row(job)).to end_with(", 20 hours/week")
+    end
+
+    it "leaves out the hours per week when compact" do
+      expect(@helper.date_row(job, compact: true)).to eq(@helper.date_range(job))
+    end
+  end
 
   describe "#skill_years" do
     it "sums the years for skills" do

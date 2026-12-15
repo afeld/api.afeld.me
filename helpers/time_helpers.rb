@@ -13,10 +13,10 @@ module TimeHelpers
     end
   end
 
-  def date(date_str)
+  def date(date_str, compact: false)
     obj = parse_date(date_str)
 
-    if month_only?(date_str)
+    if compact || month_only?(date_str)
       datetime = obj.strftime("%Y-%m")
       display_date = obj.strftime("%b %Y")
     else
@@ -27,9 +27,9 @@ module TimeHelpers
     "<time datetime=\"#{datetime}\">#{display_date}</time>"
   end
 
-  def date_range(obj)
-    start_date = date(obj.start_date)
-    end_date = obj["end_date"] ? date(obj.end_date) : "present"
+  def date_range(obj, compact: false)
+    start_date = date(obj.start_date, compact: compact)
+    end_date = obj["end_date"] ? date(obj.end_date, compact: compact) : "present"
     "#{start_date} — #{end_date}"
   end
 
