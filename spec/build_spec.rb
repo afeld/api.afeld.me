@@ -1,0 +1,21 @@
+# frozen_string_literal: true
+
+# Checks the HTML that the site builds.
+RSpec.describe "built pages" do
+  before(:all) do
+    # Middleman reads source files as US-ASCII without a UTF-8 locale.
+    built = system({"LANG" => "en_US.UTF-8"}, "bundle exec middleman build", out: File::NULL)
+    raise "middleman build failed" unless built
+  end
+
+  it "have one doctype and head each" do
+    paths = Dir.glob("build/**/*.html")
+    repeated = paths.reject do |path|
+      html = File.read(path, encoding: "UTF-8")
+      html.scan("<!DOCTYPE").size == 1 && html.scan("<head>").size == 1
+    end
+
+    expect(paths).not_to be_empty
+    expect(repeated).to eq([])
+  end
+end

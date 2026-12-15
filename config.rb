@@ -48,3 +48,6 @@ page "/*", layout: false
 # end
 
 set :markdown, parse_block_html: true
+
+# tilt 2.10 registers its own template for "html.erb", which outranks the one Middleman prefers for "erb". Without this, content_for repeats the layout's head.
+::Tilt.prefer(::Middleman::Renderers::ERb::Template, "html.erb")
