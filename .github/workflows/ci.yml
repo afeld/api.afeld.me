@@ -10,7 +10,7 @@ jobs:
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: .tool-versions
+          ruby-version: 4.0.10
           bundler-cache: true
       - name: Run tests
         run: bundle exec rspec
