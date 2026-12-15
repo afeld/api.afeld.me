@@ -8,6 +8,9 @@ end
 activate :directory_indexes
 activate :livereload
 
+# Otherwise the preview server looks up this machine's hostname over multicast DNS, which crashes it with EHOSTUNREACH where that's blocked
+set :bind_address, "127.0.0.1"
+
 # Layouts
 # https://middlemanapp.com/basics/layouts/
 
