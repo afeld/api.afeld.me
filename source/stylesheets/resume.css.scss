@@ -173,6 +173,16 @@ nav[data-toggle="toc"] .nav > li > a {
     }
   }
 
+  // so the space after the last section does not spill onto a blank page
+  @media print {
+    > .grid-wrap:last-child,
+    > .grid-wrap:last-child h2,
+    > .grid-wrap:last-child .listing,
+    > .grid-wrap:last-child p {
+      margin-bottom: 0;
+    }
+  }
+
   // floated dates squeeze the text on narrow screens
   @media print, screen and (min-width: $column-break) {
     .dates {
@@ -240,6 +250,8 @@ nav[data-toggle="toc"] .nav > li > a {
 @media print {
   html {
     font-size: 0.8rem;
+    // the layout pads the page, which can spill onto a blank one
+    padding-bottom: 0;
   }
 
   .topnav {
