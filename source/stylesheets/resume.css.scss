@@ -69,7 +69,8 @@ nav[data-toggle="toc"] .nav > li > a {
 
 .name {
   color: #00be13;
-  font-size: 5rem;
+  // shrink with the screen, so the longest word fits beside the page padding
+  font-size: clamp(3rem, 16vw, 5rem);
 }
 
 .meta .content-inner {
