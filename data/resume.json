@@ -93,7 +93,7 @@
           {
             "group": "Cal-ITP",
             "title": null,
-            "description": "Helped streamline the process for transit riders in California to qualify for and receive discounts. Worked on indentity verfication, integrations, infrastructure, security, and privacy.",
+            "description": "Helped streamline the process for transit riders in California to qualify for and receive discounts. Worked on identity verification, integrations, infrastructure, security, and privacy.",
             "url": "https://www.calitp.org/"
           },
           {
@@ -232,7 +232,7 @@
           {
             "group": null,
             "title": "Discovery",
-            "description": "Helped the team identify security threats andconcerns around their software development, deployment, and operation. We then looked at the underlying problems and possible solutions for each. Tasks were then prioritized based on the ranking of the corresponding concern.",
+            "description": "Helped the team identify security threats and concerns around their software development, deployment, and operation. We then looked at the underlying problems and possible solutions for each. Tasks were then prioritized based on the ranking of the corresponding concern.",
             "url": "https://medium.com/nycplanninglabs/devops-and-security-on-a-small-team-8709cfc5b0aa"
           },
           {
@@ -406,7 +406,7 @@
         "organization": "Open source contribution",
         "url": "https://bigquery.cloud.google.com/savedquery/197011051441:4bf2e709159e4256803f2f3637e30ef1",
         "title": null,
-        "description": "<a href=\"https://pandas.pydata.org/\">pandas</a> maintainer. Have contributed to many other projects, including <a href=\"https://www.ansible.com/\">Ansible</a>, <a href=\"https://backbonejs.org/\">Backbone.js</a>, <a href=\"https://www.instructure.com/canvas\">Canvas LMS</a>, <a href=\"https://www.cloudfoundry.org/\">Cloud Foundry</a>, <a href=\"https://concourse-ci.org/\">ConcourseCI</a>, <a href=\"https://docs.conda.io/\">Conda</a>, <a href=\"https://consuldemocracy.org/\">CONSUL</a></a>, <a href=\"https://golang.github.io/dep/\">Dep</a>, <a href=\"https://www.docker.com/\">Docker</a>, <a href=\"https://greatexpectations.io/\">Great Expectations</a>, <a href=\"https://brew.sh/\">Homebrew</a>, <a href=\"https://jekyllrb.com/\">Jekyll</a>, <a href=\"https://www.packer.io/\">Packer</a>, <a href=\"https://www.terraform.io/\">Terraform</a>, <a href=\"https://www.travis-ci.com/\">TravisCI</a>, <a href=\"https://www.vagrantup.com/\">Vagrant</a>, and <a href=\"https://code.visualstudio.com/\">Visual Studio Code (VSCode)</a>.",
+        "description": "<a href=\"https://pandas.pydata.org/\">pandas</a> maintainer. Have contributed to many other projects, including <a href=\"https://www.ansible.com/\">Ansible</a>, <a href=\"https://backbonejs.org/\">Backbone.js</a>, <a href=\"https://www.instructure.com/canvas\">Canvas LMS</a>, <a href=\"https://www.cloudfoundry.org/\">Cloud Foundry</a>, <a href=\"https://concourse-ci.org/\">ConcourseCI</a>, <a href=\"https://docs.conda.io/\">Conda</a>, <a href=\"https://consuldemocracy.org/\">CONSUL</a>, <a href=\"https://golang.github.io/dep/\">Dep</a>, <a href=\"https://www.docker.com/\">Docker</a>, <a href=\"https://greatexpectations.io/\">Great Expectations</a>, <a href=\"https://brew.sh/\">Homebrew</a>, <a href=\"https://jekyllrb.com/\">Jekyll</a>, <a href=\"https://www.packer.io/\">Packer</a>, <a href=\"https://www.terraform.io/\">Terraform</a>, <a href=\"https://www.travis-ci.com/\">TravisCI</a>, <a href=\"https://www.vagrantup.com/\">Vagrant</a>, and <a href=\"https://code.visualstudio.com/\">Visual Studio Code (VSCode)</a>.",
         "start_date": "2010-09",
         "end_date": null,
         "hours": 2
@@ -465,7 +465,7 @@
           {
             "group": "School of International and Public Affairs (SIPA)",
             "title": "Python for Public Policy",
-            "description": "Introduces students with little to no programming experience to software development and data analysis though code. Covers the basics of command line, Python, Jupyter Notebooks, Pandas, and data visualization by working with open data.",
+            "description": "Introduces students with little to no programming experience to software development and data analysis through code. Covers the basics of command line, Python, Jupyter Notebooks, Pandas, and data visualization by working with open data.",
             "url": "https://python-public-policy.afeld.me/en/columbia/"
           },
           {
