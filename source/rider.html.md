@@ -29,7 +29,7 @@ Please review the considerations below to make sure we have a great, inclusive e
 If in-person,
 
 - **Video**: **USB-C** preferred. Please notify if HDMI, VGA or DVI - I can bring adapters.
-- **Power**: Preferred. Please notify if a [three-prong American outlet](https://web.archive.org/web/20201112022419/https://www.iec.ch/worldplugs/typeB.htm) will not be available - I can bring an adapter.
+- **Power**: Preferred. Please notify if a [three-prong American outlet](https://www.worldstandards.eu/electricity/plugs-and-sockets/ab/) will not be available - I can bring an adapter.
 - **Wi-fi**: Preferred. Please notify if not available.
 
 ### Accessibility
@@ -41,7 +41,7 @@ If in-person,
 
 ### Safety
 
-- Have a **[Code of Conduct](https://web.archive.org/web/20210515040010/https://www.ashedryden.com/blog/codes-of-conduct-101-faq)** with clear reporting and enforcement procedures.
+- Have a **[Code of Conduct](https://policies.python.org/python.org/code-of-conduct/Best-Practices/)** with clear reporting and enforcement procedures.
 - If providing or otherwise facilitating meals, be responsive to people with **dietary restrictions**.
 
 ### Representation
@@ -60,7 +60,7 @@ While not strictly required by this rider, the following are strongly encouraged
 If in-person,
 
 - Offer **childcare and nursing room(s)** for parents of young children.
-- **Travel, meals, and lodging** must be offered for all out-of-town speakers. (No [\#PayToSpeak](https://web.archive.org/web/20200804200658/https://paytospeak.org/).)
+- **Travel, meals, and lodging** must be offered for all out-of-town speakers. (No [\#PayToSpeak](https://www.smashingmagazine.com/2018/12/state-of-commercial-web-conferences-events/).)
 
 ---
 
