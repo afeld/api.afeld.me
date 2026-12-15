@@ -56,7 +56,10 @@
           "community organizing",
           "IT policy",
           "management"
-        ]
+        ],
+        "compact_resume": {
+          "skip": true
+        }
       },
       {
         "organization": "self-employed",
@@ -109,7 +112,24 @@
             "description": "Improving DevOps and DataOps processes around the agency's data warehouse. Working through the Colorado Digital Service (CDS).",
             "url": "https://oit.colorado.gov/colorado-digital-service"
           }
-        ]
+        ],
+        "compact_resume": {
+          "title": "Freelance Technologist",
+          "skills": [
+            "Amazon Web Services (AWS)",
+            "Azure DevOps",
+            "Django",
+            "Docker",
+            "Git",
+            "GitHub",
+            "Google Cloud",
+            "JavaScript",
+            "Azure",
+            "Python",
+            "Snowflake",
+            "Terraform"
+          ]
+        }
       },
       {
         "organization": "Technology Transformation Services (TTS)",
@@ -174,7 +194,10 @@
         "end_date": "2020-02-24",
         "hours": 5,
         "employees": 12,
-        "skills": ["Git", "GitHub", "MySQL", "PHP"]
+        "skills": ["Git", "GitHub", "MySQL", "PHP"],
+        "compact_resume": {
+          "skip": true
+        }
       },
       {
         "organization": "xD",
@@ -249,7 +272,17 @@
             "description": "Automated the hardening and configuration of their servers, while finding ways to minimize the operational burden.",
             "url": "https://github.com/NYCPlanning/labs-infrastructure"
           }
-        ]
+        ],
+        "compact_resume": {
+          "skills": [
+            "Ansible",
+            "Docker",
+            "Git",
+            "GitHub",
+            "JavaScript",
+            "security compliance"
+          ]
+        }
       },
       {
         "organization": "18F",
@@ -340,7 +373,32 @@
             "description": "Supervised a team of engineers, providing mentorship, soliciting peer reviews, mediating conflicts, etc.",
             "url": null
           }
-        ]
+        ],
+        "compact_resume": {
+          "description": "Worked with internal and external government agency partners to modernize technology practices. Served as a subject matter expert in development of custom web applications, DevSecOps, ATOs, and open source.",
+          "skills": [
+            "Amazon Web Services (AWS)",
+            "Ansible",
+            "CSS",
+            "Docker",
+            "Git",
+            "GitHub",
+            "Go",
+            "HTML",
+            "IT policy",
+            "JavaScript",
+            "Jekyll",
+            "Jenkins",
+            "PostgreSQL",
+            "public speaking",
+            "Python",
+            "React",
+            "Ruby on Rails",
+            "Ruby",
+            "security compliance",
+            "Terraform"
+          ]
+        }
       },
       {
         "organization": "GitHub",
@@ -364,7 +422,21 @@
           "Ruby",
           "Ruby on Rails",
           "teaching"
-        ]
+        ],
+        "compact_resume": {
+          "description": "Worked to understand students' and teachers' obstacles to using professional software development practices in their classes, and conducted trainings on collaborative coding internationally.",
+          "skills": [
+            "CSS",
+            "Git",
+            "GitHub",
+            "HTML",
+            "JavaScript",
+            "Jekyll",
+            "public speaking",
+            "Ruby",
+            "Ruby on Rails"
+          ]
+        }
       },
       {
         "organization": "Artsy",
@@ -386,7 +458,10 @@
           "jQuery",
           "Ruby",
           "Ruby on Rails"
-        ]
+        ],
+        "compact_resume": {
+          "skip": true
+        }
       },
       {
         "organization": "Jux",
@@ -408,7 +483,10 @@
           "MongoDB",
           "Ruby",
           "Ruby on Rails"
-        ]
+        ],
+        "compact_resume": {
+          "skip": true
+        }
       },
       {
         "organization": "Open source contribution",
@@ -417,7 +495,10 @@
         "description": "<a href=\"https://pandas.pydata.org/\">pandas</a> maintainer. Have contributed to many other projects, including <a href=\"https://www.ansible.com/\">Ansible</a>, <a href=\"https://backbonejs.org/\">Backbone.js</a>, <a href=\"https://www.instructure.com/canvas\">Canvas LMS</a>, <a href=\"https://www.cloudfoundry.org/\">Cloud Foundry</a>, <a href=\"https://concourse-ci.org/\">ConcourseCI</a>, <a href=\"https://docs.conda.io/\">Conda</a>, <a href=\"https://consuldemocracy.org/\">CONSUL</a>, <a href=\"https://golang.github.io/dep/\">Dep</a>, <a href=\"https://www.docker.com/\">Docker</a>, <a href=\"https://greatexpectations.io/\">Great Expectations</a>, <a href=\"https://brew.sh/\">Homebrew</a>, <a href=\"https://jekyllrb.com/\">Jekyll</a>, <a href=\"https://www.packer.io/\">Packer</a>, <a href=\"https://www.terraform.io/\">Terraform</a>, <a href=\"https://www.travis-ci.com/\">TravisCI</a>, <a href=\"https://www.vagrantup.com/\">Vagrant</a>, and <a href=\"https://code.visualstudio.com/\">Visual Studio Code (VSCode)</a>.",
         "start_date": "2010-09",
         "end_date": null,
-        "hours": 2
+        "hours": 2,
+        "compact_resume": {
+          "skip": true
+        }
       },
       {
         "organization": "American Express Publishing",
@@ -438,7 +519,10 @@
           "Ruby",
           "Ruby on Rails",
           "Sinatra"
-        ]
+        ],
+        "compact_resume": {
+          "skip": true
+        }
       }
     ],
     "teaching": [
@@ -450,7 +534,10 @@
         "start_date": "2024-07",
         "end_date": null,
         "hours": 1,
-        "skills": ["community organizing"]
+        "skills": ["community organizing"],
+        "compact_resume": {
+          "skip": true
+        }
       },
       {
         "organization": "Columbia University",
@@ -494,7 +581,10 @@
             "description": "Taught an introduction to technology for business people, also known as \"Technology Foundations\". It was a survey course, providing a holistic introduction to tools, roles, and processes of technology and technology organizations.",
             "url": "https://courseworks2.columbia.edu/courses/198128"
           }
-        ]
+        ],
+        "compact_resume": {
+          "skip": true
+        }
       },
       {
         "organization": "The New School",
@@ -505,7 +595,10 @@
         "end_date": "2020-10",
         "hours": 4,
         "employees": 1000,
-        "skills": ["JavaScript", "public speaking", "teaching"]
+        "skills": ["JavaScript", "public speaking", "teaching"],
+        "compact_resume": {
+          "skip": true
+        }
       },
       {
         "organization": "Cornell Tech",
@@ -515,7 +608,10 @@
         "start_date": "2016-08",
         "end_date": "2016-12",
         "hours": 20,
-        "employees": 10000
+        "employees": 10000,
+        "compact_resume": {
+          "skip": true
+        }
       },
       {
         "organization": "EmpireConf",
@@ -525,7 +621,10 @@
         "start_date": "2015-01",
         "end_date": "2024-12",
         "hours": 1,
-        "skills": ["community organizing", "public speaking", "teaching"]
+        "skills": ["community organizing", "public speaking", "teaching"],
+        "compact_resume": {
+          "skip": true
+        }
       },
       {
         "organization": "New York University (NYU)",
@@ -574,7 +673,25 @@
             "description": "This class got students to apply new techniques to analyze social problems using and combining large quantities of heterogeneous data from a variety of different sources, through machine learning, data mining, and data science.",
             "url": "https://wagner.nyu.edu/education/courses/advanced-data-analytics-and-evidence-building"
           }
-        ]
+        ],
+        "compact_resume": {
+          "organization": "<a href=\"https://www.columbia.edu\">Columbia University</a> and <a href=\"https://www.nyu.edu\">NYU</a>",
+          "url": null,
+          "title": "Adjunct Professor",
+          "description": "Teach coding and data skills to policy students at the Columbia School of International and Public Affairs (SIPA) and NYU's Wagner Graduate School of Public Service.",
+          "skills": [
+            "CSS",
+            "Git",
+            "GitHub",
+            "HTML",
+            "JavaScript",
+            "management",
+            "NodeJS",
+            "Python",
+            "public speaking",
+            "Terraform"
+          ]
+        }
       },
       {
         "organization": "City University of New York (CUNY)",
@@ -597,7 +714,10 @@
           "Ruby on Rails",
           "Ruby",
           "teaching"
-        ]
+        ],
+        "compact_resume": {
+          "skip": true
+        }
       },
       {
         "organization": "General Assembly",
@@ -615,7 +735,10 @@
           "jQuery",
           "public speaking",
           "teaching"
-        ]
+        ],
+        "compact_resume": {
+          "skip": true
+        }
       },
       {
         "organization": "Hacker Hours",
@@ -639,7 +762,10 @@
           "Ruby on Rails",
           "Ruby",
           "teaching"
-        ]
+        ],
+        "compact_resume": {
+          "skip": true
+        }
       }
     ],
     "dance": [
