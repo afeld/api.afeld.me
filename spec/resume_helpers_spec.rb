@@ -19,6 +19,19 @@ end
 RSpec.describe ResumeHelpers do
   before { @helper = TestableResumeHelpers.new }
 
+  describe "#all_jobs" do
+    it "lists current coding jobs, then current teaching jobs, then past ones, newest first" do
+      job = ->(name, start_date, end_date = nil) { {name: name, start_date: start_date, end_date: end_date} }
+      experience = {
+        coding: [job.call("old past", "2010-01", "2011-01"), job.call("current coding", "2012-01")],
+        teaching: [job.call("new past", "2020-01", "2021-01"), job.call("current teaching", "2022-01")]
+      }
+      allow(@helper).to receive(:data).and_return(Hashie::Mash.new({resume: {experience: experience}}))
+
+      expect(@helper.all_jobs.map(&:name)).to eq(["current coding", "current teaching", "new past", "old past"])
+    end
+  end
+
   describe "#date_row" do
     let(:job) { Hashie::Mash.new({start_date: "2019-01", end_date: "2020-01", hours: 20}) }
 

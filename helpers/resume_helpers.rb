@@ -2,13 +2,16 @@
 
 module ResumeHelpers
   def all_jobs
-    jobs = (data.resume.experience.coding + data.resume.experience.teaching).sort_by(&:start_date).reverse
+    jobs = newest_first(data.resume.experience.coding) + newest_first(data.resume.experience.teaching)
 
-    # put current jobs in front of past ones
-    current = jobs.select { |job| job.end_date.nil? }
-    past = jobs.select { |job| job.end_date.present? }
+    # put current jobs in front of past ones, with coding before teaching
+    current, past = jobs.partition { |job| job.end_date.nil? }
 
-    current + past
+    current + newest_first(past)
+  end
+
+  def newest_first(jobs)
+    jobs.sort_by(&:start_date).reverse
   end
 
   def skill_years(jobs)
