@@ -16,6 +16,12 @@ RSpec.describe "built pages" do
     expect(full).not_to include("Clients include")
   end
 
+  it "include the personal statement on both resumes" do
+    ["build/resume/index.html", "build/resume/compact/index.html"].each do |path|
+      expect(File.read(path, encoding: "UTF-8")).to include("Technology leader with")
+    end
+  end
+
   it "have one doctype and head each" do
     paths = Dir.glob("build/**/*.html")
     repeated = paths.reject do |path|
