@@ -7,7 +7,7 @@
     <% end %>
   </div>
   <div class="content">
-    <% all_jobs.each do |job| %>
+    <% page_jobs.each do |job| %>
       <% unless job.skip %>
         <%= partial 'resume/job', locals: { job: job } %>
       <% end %>

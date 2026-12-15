@@ -149,7 +149,10 @@
             "description": "Was responsible for the security risk of ten systems across TTS, including cross-agency platforms like data.gov, Federalist, and search.gov.",
             "url": null
           }
-        ]
+        ],
+        "compact_resume": {
+          "description": "Led the <a href=\"https://web.archive.org/web/20210918004657/https://handbook.tts.gsa.gov/office-of-solutions/tech-portfolio/\">Technology Portfolio</a>, a team within the General Services Administration (GSA) that oversaw, managed, and coordinated everything technology-related that cut across the organization. Particular focus on security, compliance, infrastructure, and tech policy."
+        }
       },
       {
         "organization": "Upsolve",
@@ -208,7 +211,11 @@
             "description": "Led a project to reduce the amount of time spent authoring, reviewing, and editing the security compliance documentation leading up to an Authority to Operate (ATO).",
             "url": "https://github.com/uscensusbureau/fismatic"
           }
-        ]
+        ],
+        "compact_resume": {
+          "organization": "xD (Census Bureau)",
+          "description": "Helped to \"build experimental data products for the public good\" with federal agencies."
+        }
       },
       {
         "organization": "NYC Planning Labs",

@@ -32,6 +32,22 @@ RSpec.describe ResumeHelpers do
     end
   end
 
+  describe "#for_compact" do
+    it "applies each job's compact_resume overrides, and leaves out skipped jobs" do
+      jobs = [
+        Hashie::Mash.new({title: "Lecturer", url: "x", compact_resume: {title: "Professor", url: nil}}),
+        Hashie::Mash.new({title: "Founder", compact_resume: {skip: true}}),
+        Hashie::Mash.new({title: "Engineer"})
+      ]
+
+      result = @helper.for_compact(jobs)
+
+      expect(result.map(&:title)).to eq(["Professor", "Engineer"])
+      expect(result.first.url).to be_nil
+      expect(jobs.first.title).to eq("Lecturer")
+    end
+  end
+
   describe "#date_row" do
     let(:job) { Hashie::Mash.new({start_date: "2019-01", end_date: "2020-01", hours: 20}) }
 

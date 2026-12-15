@@ -10,6 +10,15 @@ module ResumeHelpers
     current + newest_first(past)
   end
 
+  # Jobs as the compact resume tells them, without changing what the full resume says.
+  def for_compact(jobs)
+    jobs.map { |job| job.merge(job["compact_resume"] || {}) }.reject(&:skip)
+  end
+
+  def page_jobs
+    current_page.data.compact_resume ? for_compact(all_jobs) : all_jobs
+  end
+
   def newest_first(jobs)
     jobs.sort_by(&:start_date).reverse
   end

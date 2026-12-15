@@ -4,11 +4,13 @@
   </div>
   <div class="content">
     <% [7..infinity, 4..6, 1..3].each do |yrs| %>
+      <% names = skills(page_jobs, yrs) %>
+      <% next if names.empty? %>
       <p>
         <strong>
           <%= yrs.begin %><%= yrs.end == infinity ? '+' : "-#{yrs.end}" %> years experience:
         </strong>
-        <%= skills(all_jobs, yrs).join(', ') %>
+        <%= names.join(', ') %>
       </p>
     <% end %>
   </div>

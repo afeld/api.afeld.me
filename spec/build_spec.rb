@@ -22,6 +22,12 @@ RSpec.describe "built pages" do
     end
   end
 
+  it "leave out skill ranges with no skills" do
+    compact = File.read("build/resume/compact/index.html", encoding: "UTF-8")
+
+    expect(compact).not_to match(%r{years experience:\s*</strong>\s*</p>})
+  end
+
   it "have one doctype and head each" do
     paths = Dir.glob("build/**/*.html")
     repeated = paths.reject do |path|
