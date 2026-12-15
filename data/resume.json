@@ -113,7 +113,7 @@
       },
       {
         "organization": "Technology Transformation Services (TTS)",
-        "url": "https://www.gsa.gov/about-us/organization/federal-acquisition-service/technology-transformation-services",
+        "url": "https://web.archive.org/web/20240601221517/https://www.gsa.gov/about-us/organization/federal-acquisition-service/technology-transformation-services",
         "title": "Technology Director",
         "description": "GS-15. Supervisory Information Technology (IT) Specialist in Information Security (INFOSEC). Led the <a href=\"https://web.archive.org/web/20210918004657/https://handbook.tts.gsa.gov/office-of-solutions/tech-portfolio/\">Technology Portfolio</a>, a team within the General Services Administration (GSA) that oversaw, managed, and coordinated everything technology-related that cut across TTS, as well as anything technology-related that would affect TTS from the outside. Particular focus on security, compliance, infrastructure, and tech policy.",
         "start_date": "2019-07-07",
@@ -197,7 +197,7 @@
             "group": "Recalls",
             "title": null,
             "description": "Worked with regulatory agencies and large companies to improve the quality, consistency, and delivery of federal recall data through their APIs.",
-            "url": "https://www.usa.gov/recalls"
+            "url": "https://web.archive.org/web/20170513091202/https://www.usa.gov/recalls"
           },
           {
             "group": "Census Self-Response Red Team",
@@ -219,7 +219,7 @@
       },
       {
         "organization": "NYC Planning Labs",
-        "url": "https://planninglabs.nyc",
+        "url": "https://web.archive.org/web/20200523123216/https://labs.planning.nyc.gov/",
         "title": "Consultant",
         "description": "Helped the Labs group within New York City's Department of City Planning <a href=\"https://medium.com/nyc-planning-digital/devops-and-security-on-a-small-team-8709cfc5b0aa\">improve their DevSecOps practices.</a>",
         "start_date": "2018-06",
@@ -253,7 +253,7 @@
       },
       {
         "organization": "18F",
-        "url": "https://18f.gsa.gov",
+        "url": "https://18f.org",
         "title": "Innovation Specialist",
         "description": "GS-15. Was a federal employee in the General Services Administration (GSA), working with internal and external government agency partners to modernize technology practices through multiple engagements. Served as a subject matter expert in development of custom web applications, DevSecOps, ATOs, and open source. Participated and led multiple user research sessions.",
         "start_date": "2014-10-20",
@@ -296,7 +296,7 @@
             "group": "DevSecOps Working Group",
             "title": "Technical Lead",
             "description": "Helped GSA systems migrate to the cloud by developing reusable components and processes around logging, monitoring, deployment, operating system hardening, automated testing, etc. This helped systems to incorporate operational best practices, while streamlining their security assessments. Helped build the DevSecOps-driven GRACE infrastucture-as-a-service (IaaS) platform through hybrid cloud + on-premise network design and infrastructure as code.",
-            "url": "https://tech.gsa.gov/guides/dev_sec_ops_guide/"
+            "url": "https://web.archive.org/web/20190819053711/https://tech.gsa.gov/guides/dev_sec_ops_guide/"
           },
           {
             "group": "CIO Liaison",
@@ -308,13 +308,13 @@
             "group": "Project Boise",
             "title": "Project Lead",
             "description": "Led a team to research software security compliance (Authority to Operate, or ATO) processes across the federal government, to understand how they vary across agencies, and how they could be streamlined. Managed budget of $165,000, staff, and project direction, while interacting with Chief Information Officers (CIOs), Chief Information Security Officers (CISOs), the Nation Institute of Standards and Technology (NIST), vendors, the White House, and more.",
-            "url": "https://boise.18f.gov"
+            "url": "https://web.archive.org/web/20181118122854/https://boise.18f.gov/"
           },
           {
             "group": "ATO Sprinting/Streamlining Team",
             "title": null,
             "description": "Helped 18F projects achieve FISMA compliance by writing documentation and providing hands-on assistance with improving their application security and completing compliance documentation, while ensuring DevSecOps best practices. We were able to reduce the time to ATO from six months to one.",
-            "url": "https://before-you-ship.18f.gov"
+            "url": "https://web.archive.org/web/20180627133626/https://before-you-ship.18f.gov/"
           },
           {
             "group": "cloud.gov",
@@ -486,7 +486,7 @@
             "group": "SIPA",
             "title": "Advanced Computing for Policy",
             "description": "Building and teaching a follow-up course to Computing in Context, the two of which form the core sequence for the new <a href=\"https://www.sipa.columbia.edu/sipa-education/masters-programs/concentrations/data-science-policy\">Data Science for Policy</a> program. The course will give students a better understanding of computer science fundamentals, learning how data works in a broader context. They will learn and use APIs, databases, cloud services, and other technologies, processes, and considerations that go into complex data systems.",
-            "url": "https://docs.google.com/document/d/14hGiU8LP0vosSnaT2z_3BYIQM1S4stPN/edit"
+            "url": "https://github.com/advanced-computing/course-materials"
           },
           {
             "group": "School of Professional Studies (SPS)",
@@ -519,7 +519,7 @@
       },
       {
         "organization": "EmpireConf",
-        "url": "https://empireconf.org/",
+        "url": "https://web.archive.org/web/20171010200341/http://2017.empireconf.org/",
         "title": "Organizer",
         "description": "One of the organizers for the annual EmpireNode/EmpireJS/EmpireConf JavaScript conferences.",
         "start_date": "2015-01",
@@ -578,7 +578,7 @@
       },
       {
         "organization": "City University of New York (CUNY)",
-        "url": "https://github.com/cuny-nytech/syllabus",
+        "url": "https://web.archive.org/web/20180611032847/https://github.com/cuny-nytech/syllabus",
         "title": "Instructor",
         "description": "Designed curriculum and was lead instructor for the NYTech program, which helped seniors and graduate students build practical skills necessary for joining startups based in New York City, such as version control, web development, and resume writing. The culminating project was a class-wide collaboration to build a new site for a non-profit.",
         "start_date": "2014-09",
@@ -863,7 +863,7 @@
       "title": "Search for Static Sites",
       "event": "The New Dynamic meetup",
       "date": "2016-08-04",
-      "url": "https://www.jamstack.nyc/video/search-for-static-sites/"
+      "url": "https://web.archive.org/web/20210816063649/https://www.jamstack.nyc/video/search-for-static-sites/"
     },
     {
       "title": "Learning Teaching",
@@ -874,7 +874,7 @@
       "title": "Everything I Think I Understand About IT Compliance",
       "event": "DigitalGov",
       "date": "2016-07-25",
-      "url": "https://www.youtube.com/watch?v=-Nc4GXPxpQg"
+      "url": "https://web.archive.org/web/20190404082234/https://www.youtube.com/watch?v=-Nc4GXPxpQg"
     },
     {
       "title": "cloud.gov with Aidan Feldman",
@@ -886,7 +886,7 @@
       "title": "DevOps at Large: Modernizing apps and infrastructure in the federal government",
       "event": "O'Reilly OSCON",
       "date": "2016-05-18",
-      "url": "https://www.youtube.com/watch?v=X2Drua-AEBg"
+      "url": "https://web.archive.org/web/20210723011921/https://www.youtube.com/watch?v=X2Drua-AEBg"
     },
     {
       "title": "Dance, for the Unitiated",
@@ -912,7 +912,7 @@
       "title": "E Pluribus Unum: Building better software in the US government",
       "event": "Pivotal New York Tech Talks meetup",
       "date": "2015-07-14",
-      "url": "https://original.livestream.com/pivotallabs/video?clipId=pla_46c12eee-de95-410a-bcb5-54918f7edfae"
+      "url": "https://web.archive.org/web/20151110154514/http://original.livestream.com:80/pivotallabs/video?clipId=pla_46c12eee-de95-410a-bcb5-54918f7edfae&utm_source=lslibrary&utm_medium=ui-thumb"
     },
     {
       "title": "Open by Default",
@@ -945,7 +945,7 @@
       "title": "Magickly, Mustachio, & Stateless APIs",
       "event": "Code Genius meetup",
       "date": "2015-02-26",
-      "url": "https://www.youtube.com/watch?v=X3VdlBDCJSA"
+      "url": "https://web.archive.org/web/20190723043337/https://www.youtube.com/watch?v=X3VdlBDCJSA"
     },
     {
       "title": "Intro to Backbone Unit Testing",
@@ -1022,20 +1022,20 @@
       "description": "Talk and panelist on how to make APIs developer-friendly.  I did a slow jam.",
       "event": "Business of APIs Conference",
       "date": "2012-10-17",
-      "url": "https://afeld.me/nerdery/816975"
+      "url": "https://web.archive.org/web/20130613200751/http://afeld.me/nerdery/816975"
     },
     {
       "title": "Junior Developer panel",
       "description": "Organizer and moderator of panel on how to get your first job as a programmer.",
       "event": "NYC on Rails meetup",
       "date": "2012-09-19",
-      "url": "https://afeld.me/nerdery/522101"
+      "url": "https://web.archive.org/web/20130505022647/http://afeld.me/nerdery/522101"
     },
     {
       "title": "Learn2Code",
       "event": "Hacking for Hustlers meetup",
       "date": "2011-11-14",
-      "url": "https://afeld.me/nerdery/38274"
+      "url": "https://web.archive.org/web/20130614193146/http://afeld.me/nerdery/38274"
     },
     {
       "title": "Animation with HTML5: An Overview",
@@ -1103,7 +1103,7 @@
       "title": "Decoding DevOps",
       "publisher": "Criterion Conferences",
       "date": "2019-10-01",
-      "url": "https://www.criterionconferences.com/blog/government/decoding-devops-aidan-feldman/"
+      "url": "https://web.archive.org/web/20191120094225/https://www.criterionconferences.com/blog/government/decoding-devops-aidan-feldman/"
     },
     {
       "title": "Dancing in Bodega Bags? These Artist-Activists Call It Trashion",
@@ -1175,7 +1175,7 @@
       "title": "Campus Party: Hacker do GitHub explica crescimento da 'rede social' de desenvolvedores",
       "publisher": "Exame",
       "date": "2014-01-31",
-      "url": "https://exame.abril.com.br/tecnologia/campus-party-hacker-do-github-explica-crescimento-da-rede-social-de-desenvolvedores/"
+      "url": "https://web.archive.org/web/20191020110412/https://exame.abril.com.br/tecnologia/campus-party-hacker-do-github-explica-crescimento-da-rede-social-de-desenvolvedores/"
     },
     {
       "title": "Já estamos no quarto e penúltimo dia de conteúdos da Campus Party Brasil 2014!",
@@ -1187,7 +1187,7 @@
       "title": "The Man of the (Hacker) Hour",
       "publisher": "Gilt Tech blog",
       "date": "2013-08-22",
-      "url": "https://tech.gilt.com/post/59016326319/the-man-of-the-hacker-hour/"
+      "url": "https://web.archive.org/web/20130822221714/http://tech.gilt.com/post/59016326319/the-man-of-the-hacker-hour"
     },
     {
       "title": "Hacker Hours with Aidan Feldman",
@@ -1214,7 +1214,7 @@
       "type": "blog",
       "publisher": "self",
       "date": "2025-07-23",
-      "url": "https://techmayor.nyc/"
+      "url": "https://web.archive.org/web/20250909213816/https://techmayor.nyc/"
     },
     {
       "title": "You Should Switch to Signal. Here's Why.",
@@ -1235,7 +1235,7 @@
       "type": "blog",
       "publisher": "18F",
       "date": "2019-02-07",
-      "url": "https://18f.gsa.gov/2019/02/07/the-cloud-is-not-a-virtue/"
+      "url": "https://blog.18f.org/2019/02/07/the-cloud-is-not-a-virtue/"
     },
     {
       "title": "Keeping an Eye on Your Systems",
@@ -1263,14 +1263,14 @@
       "type": "blog",
       "publisher": "18F",
       "date": "2018-08-15",
-      "url": "https://18f.gsa.gov/2018/08/15/shared-infrastructure-as-code/"
+      "url": "https://blog.18f.org/2018/08/15/shared-infrastructure-as-code/"
     },
     {
       "title": "Taking the ATO process from 6 months to 30 days",
       "type": "blog",
       "publisher": "18F",
       "date": "2018-07-19",
-      "url": "https://18f.gsa.gov/2018/07/19/taking-the-ato-process-from-6-months-to-30-days/"
+      "url": "https://blog.18f.org/2018/07/19/taking-the-ato-process-from-6-months-to-30-days/"
     },
     {
       "title": "Open Source for New York City",
@@ -1291,7 +1291,7 @@
       "type": "blog",
       "publisher": "18F Blog",
       "date": "2015-04-03",
-      "url": "https://18f.gsa.gov/2015/04/03/how-to-welcome-new-coders-to-a-civic-hackathon/"
+      "url": "https://blog.18f.org/2015/04/03/how-to-welcome-new-coders-to-a-civic-hackathon/"
     },
     {
       "title": "Learn Ruby on Rails as You Modify a Craigslist Clone",
@@ -1319,7 +1319,7 @@
       "type": "book",
       "publisher": "Backstop Media",
       "date": "2013-04-10",
-      "url": "https://bleedingedgepress.com/backbone-js/"
+      "url": "https://web.archive.org/web/20210813134054/https://bleedingedgepress.com/backbone-js/"
     },
     {
       "title": "Hacker Hours: The awesome grassroots meetup that teaches New Yorkers to code",
@@ -1333,7 +1333,7 @@
       "type": "blog",
       "publisher": "Twilio",
       "date": "2012-03-15",
-      "url": "https://www.twilio.com/blog/2012/03/hacker-olympics-the-un-hackathon-guest-post-by-aidan-feldman.html"
+      "url": "https://web.archive.org/web/20191010125232/https://www.twilio.com/blog/2012/03/hacker-olympics-the-un-hackathon-guest-post-by-aidan-feldman.html"
     }
   ]
 }
